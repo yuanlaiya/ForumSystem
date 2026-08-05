@@ -7,45 +7,41 @@
 *.dll
 *.so
 *.a
-*.pyc
-__pycache__/
-
+*.exe
 # Dependencies
-node_modules/
-venv/
-.venv/
 target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-.julia/
-zig*/
-
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
+*.swp
+*.swo
+# Environment
+.env
+.env.local
+*.env.*
+# Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Build directories (common in Java projects)
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+# Java specific
+*.jar
+*.war
+*.ear
+!*.java
+# Build directories
 build/
 dist/
+# System files
+.DS_Store
+Thumbs.db
 ```
